@@ -2,7 +2,7 @@
 name: Bash Script CI
 on:
   push:
-    brnahces: [main]
+    branches: [main]
     paths: ["**.sh"]
 jobs:
   ci-bash:
