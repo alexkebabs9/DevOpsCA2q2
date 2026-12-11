@@ -3,7 +3,7 @@ name: Bash Script CI
 
 on:
   push:
-    branches: [main]
+    branches: [BASH-CI]
     paths:
           - '**.sh'
 
